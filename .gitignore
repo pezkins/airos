@@ -1,0 +1,6 @@
+/target
+Cargo.lock
+.DS_Store
+.airos/
+.claude/settings.local.json
+.claude/plans/
